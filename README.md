@@ -10,6 +10,8 @@ total, and when. It reads the logs the agents already write, every agent and
 subagent included, and updates every 15 seconds while it's open. Nothing is
 sent anywhere.
 
+![OmaTokens showing a day of Claude Code and Codex usage, the plan limits, and a breakdown by model](docs/screenshot.png)
+
 | Agent | Logs |
 | --- | --- |
 | Claude Code | `~/.claude/projects` |
